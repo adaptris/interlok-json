@@ -3,7 +3,7 @@ name: Gradle Check
 on:
   push:
     branches-ignore:
-    - develop
+    - develop-v5
 
 permissions: read-all
 
